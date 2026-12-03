@@ -1,4 +1,4 @@
 {
-  "version": "1.1.7",
-  "notes": "### 变更\n- 登录支持 --no-browser，由宿主打开远程授权链接，原进程等待回调。\n- Git、npm 与浏览器子进程不继承 superun 业务凭据。"
+  "version": "1.1.8",
+  "notes": "更新 npm 包、安装说明和插件市场的仓库链接，并从 superun-ai 新仓库提供 Skill 更新。"
 }

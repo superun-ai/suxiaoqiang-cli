@@ -1,6 +1,6 @@
 {
   "name": "suxiaoqiang-cli",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "superun 应用管理 cli",
   "type": "module",
   "bin": {
@@ -26,11 +26,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AiGuangInc/suxiaoqiang-cli.git"
+    "url": "git+https://github.com/superun-ai/suxiaoqiang-cli.git"
   },
-  "homepage": "https://github.com/AiGuangInc/suxiaoqiang-cli#readme",
+  "homepage": "https://github.com/superun-ai/suxiaoqiang-cli#readme",
   "bugs": {
-    "url": "https://github.com/AiGuangInc/suxiaoqiang-cli/issues"
+    "url": "https://github.com/superun-ai/suxiaoqiang-cli/issues"
   },
   "license": "Apache-2.0",
   "publishConfig": {

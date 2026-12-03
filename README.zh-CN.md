@@ -18,7 +18,7 @@ npm install -g suxiaoqiang-cli
 或从源码运行：
 
 ```bash
-git clone https://github.com/AiGuangInc/suxiaoqiang-cli.git
+git clone https://github.com/superun-ai/suxiaoqiang-cli.git
 cd suxiaoqiang-cli
 npm install
 npm run build
@@ -134,7 +134,7 @@ sxq plugin skill SUPERUN_CLOUD
 安装：
 
 ```bash
-claude plugin marketplace add AiGuangInc/suxiaoqiang-cli
+claude plugin marketplace add superun-ai/suxiaoqiang-cli
 claude plugin install suxiaoqiang-cli@suxiaoqiang
 ```
 
@@ -150,7 +150,7 @@ claude plugin update suxiaoqiang-cli@suxiaoqiang
 安装：
 
 ```bash
-codex plugin marketplace add AiGuangInc/suxiaoqiang-cli --ref main
+codex plugin marketplace add superun-ai/suxiaoqiang-cli --ref main
 codex plugin add suxiaoqiang-cli@suxiaoqiang
 ```
 

@@ -18,7 +18,7 @@ npm install -g suxiaoqiang-cli
 Or run from source:
 
 ```bash
-git clone https://github.com/AiGuangInc/suxiaoqiang-cli.git
+git clone https://github.com/superun-ai/suxiaoqiang-cli.git
 cd suxiaoqiang-cli
 npm install
 npm run build
@@ -138,7 +138,7 @@ This repository publishes one shared `suxiaoqiang-cli` skill for both Claude Cod
 Install:
 
 ```bash
-claude plugin marketplace add AiGuangInc/suxiaoqiang-cli
+claude plugin marketplace add superun-ai/suxiaoqiang-cli
 claude plugin install suxiaoqiang-cli@suxiaoqiang
 ```
 
@@ -154,7 +154,7 @@ claude plugin update suxiaoqiang-cli@suxiaoqiang
 Install:
 
 ```bash
-codex plugin marketplace add AiGuangInc/suxiaoqiang-cli --ref main
+codex plugin marketplace add superun-ai/suxiaoqiang-cli --ref main
 codex plugin add suxiaoqiang-cli@suxiaoqiang
 ```
 

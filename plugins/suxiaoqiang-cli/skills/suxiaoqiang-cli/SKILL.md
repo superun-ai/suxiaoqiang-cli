@@ -230,7 +230,7 @@ plugin, or documentation publication.
      the matching GitHub release;
    - verify the remote `main` commit, tag, and release independently;
    - verify the canonical skill is readable from
-     `https://raw.githubusercontent.com/AiGuangInc/suxiaoqiang-cli/main/plugins/suxiaoqiang-cli/skills/suxiaoqiang-cli/SKILL.md`.
+     `https://raw.githubusercontent.com/superun-ai/suxiaoqiang-cli/main/plugins/suxiaoqiang-cli/skills/suxiaoqiang-cli/SKILL.md`.
 3. Publish npm only after GitHub succeeds: run `npm publish --access public`, then require
    `npm view suxiaoqiang-cli version` to equal the intended CLI version. Install that exact version
    in an isolated location and exercise the changed CLI behavior; a successful build alone is not
